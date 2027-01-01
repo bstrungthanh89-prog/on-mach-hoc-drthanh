@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hệ thống kiến thức Mạch học</title><style>*{box-sizing:border-box}body{margin:0;background:#fff;color:#1b1b1b;font:17px/1.6 "Times New Roman",Tinos,serif}main{max-width:820px;margin:0 auto;padding:28px 18px 60px}h1{font-size:30px;line-height:1.25;margin:0 0 4px}h2{font-size:23px;margin:38px 0 10px;line-height:1.3}h3{font-size:19px;margin:24px 0 8px}p{margin:0 0 12px}.by{color:#555}a{color:inherit}ul,ol{padding-left:26px}li p{margin:0 0 6px}nav{border:1px solid #999;padding:12px 16px;margin:18px 0}nav ul{margin:6px 0 0;columns:2;column-gap:30px}nav li{break-inside:avoid;padding:3px 0}.tb{overflow-x:auto;margin:10px 0 16px}table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.4}th,td{border:1px solid #777;padding:6px 9px;text-align:left;vertical-align:top}td:first-child{min-width:84px}.tang{list-style:none;padding:0;margin:12px 0}.tang li{display:grid;grid-template-columns:140px 1fr;gap:12px;border:1px solid #777;padding:10px 14px}.tang li+li{margin-top:22px;position:relative}.tang li+li:before{content:"↓";position:absolute;top:-24px;left:50%}.tang small{display:block;font-size:15px;color:#555}@media(max-width:560px){nav ul{columns:1}.tang li{grid-template-columns:1fr;gap:2px}}@media print{body{font-size:12pt}main{max-width:none;padding:0}h2,h3{break-after:avoid}tr,.tang li{break-inside:avoid}.tb{overflow:visible}@page{size:A4;margin:20mm 15mm 20mm 25mm}}</style></head><body><main>
+<h1 id="hệ-thống-kiến-thức-mạch-học">Hệ thống kiến thức Mạch học</h1>
+<p class="by">BS Nguyễn Trung Thành · 01/01/2027</p>
+<p>Bốn sách mạch học quy về được một trình tự năm tầng: hiểu mạch, bắt đúng cách, gọi đúng tên, luận ý nghĩa, rồi đối chiếu với người bệnh.</p>
+<nav aria-label="Mục lục"><b>Mục lục</b><ul><li><a href="#bản-đồ-hệ-thống">Bản đồ hệ thống</a></li><li><a href="#bốn-sách-nguồn">Bốn sách nguồn</a></li><li><a href="#tầng-1.-nguyên-lý">Tầng 1. Nguyên lý</a></li><li><a href="#tầng-2.-kỹ-thuật-bắt-mạch">Tầng 2. Kỹ thuật bắt mạch</a></li><li><a href="#tầng-3.-nhận-dạng-mạch">Tầng 3. Nhận dạng mạch</a></li><li><a href="#khóa-phân-biệt-mạch-dễ-nhầm">Khóa phân biệt mạch dễ nhầm</a></li><li><a href="#tầng-4.-luận-giải">Tầng 4. Luận giải</a></li><li><a href="#tầng-5.-kết-luận-thuận-hay-nghịch">Tầng 5. Kết luận: thuận hay nghịch</a></li><li><a href="#đối-tượng-riêng">Đối tượng riêng</a></li><li><a href="#điểm-các-sách-không-thống-nhất">Điểm các sách không thống nhất</a></li><li><a href="#mạch-thái-tố-để-ngoài-phần-chẩn-bệnh">Mạch Thái tố: để ngoài phần chẩn bệnh</a></li><li><a href="#lộ-trình-học-và-giới-hạn-sử-dụng">Lộ trình học và giới hạn sử dụng</a></li><li><a href="#nguồn">Nguồn</a></li></ul></nav>
+<h2 id="bản-đồ-hệ-thống">Bản đồ hệ thống</h2>
+<ol class="tang"><li><b>1. Nguyên lý</b><span>Khí huyết, vị khí, thận khí<small>Trả lời: vì sao mạch đổi khi người bệnh</small></span></li><li><b>2. Kỹ thuật</b><span>Ba bộ thốn, quan, xích; ba mức nhẹ, vừa, nặng; hai tay<small>Trả lời: đặt tay ở đâu, ấn thế nào, đếm ra sao</small></span></li><li><b>3. Nhận dạng</b><span>Bảy trục quan sát ra 28 mạch; khóa phân biệt cặp dễ nhầm<small>Trả lời: đây là mạch gì</small></span></li><li><b>4. Luận giải</b><span>Mạch kiêm, bộ vị tạng phủ, mùa, ngũ tà<small>Trả lời: biểu lý, hàn nhiệt, hư thực, ở tạng nào</small></span></li><li><b>5. Kết luận</b><span>So mạch với chứng: thuận hay nghịch, còn vị khí không<small>Trả lời: nặng hay nhẹ, có cần khám thêm không</small></span></li></ol>
+<p>Sai ở tầng nào thì các tầng dưới sai theo, nên gặp kết quả khó hiểu hãy quay lại tầng 2 trước.</p>
+<h2 id="bốn-sách-nguồn">Bốn sách nguồn</h2>
+<p>Sách Tần Hồ làm trục định nghĩa, sách Định Ninh làm trục thực hành, sách Nguyễn Văn Minh để đối chiếu; Mạch Thái Tố chỉ dùng được một phần nhỏ.</p>
+<div class="tb"><table>
+
+<thead>
+<tr class="header">
+<th>Ký hiệu</th>
+<th>Sách</th>
+<th>Mạnh ở đâu</th>
+<th>Cách dùng trong hệ thống này</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>TH</td>
+<td>Tần Hồ mạch học (Lý Thời Trân), bản dịch có lời giải</td>
+<td>Định nghĩa 27 mạch, so sánh mạch gần giống, mạch theo ba bộ; có phê bình chỗ thiếu căn cứ</td>
+<td>Chuẩn định nghĩa</td>
+</tr>
+<tr class="even">
+<td>ĐN</td>
+<td>Định Ninh tôi học mạch (Lê Đức Thiếp, 1981)</td>
+<td>Cách đặt tay, trình tự khám, mạch kiêm, mạch sáu tạng, ca thật và cả lần đoán sai</td>
+<td>Chuẩn thao tác</td>
+</tr>
+<tr class="odd">
+<td>NM</td>
+<td>Phương pháp xem mạch Đông phương (Nguyễn Văn Minh)</td>
+<td>Tám mạch đại cương, vị khí, thuận nghịch</td>
+<td>Đối chiếu; phần hai là Thái tố, phần ba là gối thuốc</td>
+</tr>
+<tr class="even">
+<td>TT</td>
+<td>Mạch Thái Tố (Nguyễn Khắc Thành dịch, 1973)</td>
+<td>Có vài chương trùng mạch học thông thường: ba mức ấn, bảy mạch quái</td>
+<td>Chỉ dùng phần chẩn bệnh; phần đoán số mệnh để riêng</td>
+</tr>
+</tbody>
+</table></div>
+<p>Ba sách TH, NM, TT là bản quét, chữ được nhận dạng tự động rồi đối chiếu ảnh ở một số trang then chốt. TH và phần chẩn bệnh của ĐN, TT đã đọc kỹ; các chương thơ, phú và bệnh chứng của NM và phần nội thương của ĐN chỉ đọc lướt. Bản quét TT thiếu trang in 20, 21, 37, 38.</p>
+<h2 id="tầng-1.-nguyên-lý">Tầng 1. Nguyên lý</h2>
+<p>Mạch là khí huyết vận hành trong đường mạch, nên khí huyết đổi thì mạch đổi. Mọi suy luận ở các tầng sau đều dựa trên ba ý:</p>
+<ul>
+<li><p><strong>Khí đẩy, huyết chảy.</strong> Khí huyết thịnh thì mạch thịnh, suy thì mạch suy, loạn thì mạch bệnh (ĐN chương II; NM).</p></li>
+<li><p><strong>Hai gốc.</strong> Thận là gốc khởi động, tỳ vị là nguồn nuôi. Vì vậy sách xem mạch xích để biết gốc và xem vị khí để biết sức sống.</p></li>
+<li><p><strong>Vị khí là thước đo nặng nhẹ.</strong> Mạch hòa hoãn, có lực, có thần là còn vị khí, dù đang mang tên mạch nào. Mạch chuyển từ căng gấp sang hòa hoãn là chiều tốt; ngược lại là chiều xấu (NM).</p></li>
+</ul>
+<h2 id="tầng-2.-kỹ-thuật-bắt-mạch">Tầng 2. Kỹ thuật bắt mạch</h2>
+<p>Không có thao tác chuẩn thì tên mạch không so sánh được giữa hai người khám.</p>
+<ol type="1">
+<li><p>Người bệnh nghỉ yên, cổ tay ngửa, có gối lót nhỏ và chắc. Sách ưu tiên sáng sớm, nhưng ĐN và TH đều chấp nhận giờ khác nếu người bệnh yên.</p></li>
+<li><p>Người khám điều hòa hơi thở, lấy hơi thở của mình làm nhịp đếm.</p></li>
+<li><p>Ngón giữa đặt vào bộ quan (ngang mỏm trâm quay), rồi ngón trỏ vào thốn, ngón nhẫn vào xích. Người cao đặt thưa, người thấp đặt khít.</p></li>
+<li><p>Ấn ba mức: nhẹ xem biểu và phủ, vừa xem vị khí, nặng xem lý và tạng.</p></li>
+<li><p>Xem từng bộ (đơn khán) rồi xem chung ba bộ (tổng khán), so hai tay.</p></li>
+<li><p>Đếm đủ 50 nhịp nếu nghi mạch ngừng.</p></li>
+<li><p>Lần khám đầu nên bắt lại sau vài phút. ĐN ghi nhận mạch hay đổi khi người bệnh hồi hộp.</p></li>
+<li><p>Không thấy mạch ở chỗ thường lệ thì tìm mạch phản quan ở phía mặt lưng cổ tay trước khi kết luận mất mạch.</p></li>
+</ol>
+<h3 id="sáu-bộ-và-tạng-phủ">Sáu bộ và tạng phủ</h3>
+<p>Năm tạng ở sáu bộ được các sách xếp giống nhau; chỗ khác nhau nằm ở các phủ và ở xích phải.</p>
+<div class="tb"><table>
+
+<thead>
+<tr class="header">
+<th>Bộ</th>
+<th>Tay trái</th>
+<th>Tay phải</th>
+<th>Vùng cơ thể</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Thốn</td>
+<td>Tâm, tiểu trường</td>
+<td>Phế, đại trường</td>
+<td>Ngực trở lên</td>
+</tr>
+<tr class="even">
+<td>Quan</td>
+<td>Can, đởm</td>
+<td>Tỳ, vị</td>
+<td>Từ cơ hoành đến rốn</td>
+</tr>
+<tr class="odd">
+<td>Xích</td>
+<td>Thận, bàng quang</td>
+<td>Mệnh môn, tam tiêu, tâm bào</td>
+<td>Từ rốn trở xuống</td>
+</tr>
+</tbody>
+</table></div>
+<p>Bảng theo Vương Thúc Hòa, được ĐN và TT dùng. TH xếp tiểu trường ở xích trái, đại trường ở xích phải.</p>
+<h2 id="tầng-3.-nhận-dạng-mạch">Tầng 3. Nhận dạng mạch</h2>
+<p>Mọi tên mạch đều là tổ hợp của bảy câu hỏi. Trả lời lần lượt thì ra tên, không cần thuộc lòng cả danh sách.</p>
+<div class="tb"><table>
+
+<thead>
+<tr class="header">
+<th>Trục</th>
+<th>Câu hỏi</th>
+<th>Mạch tiêu biểu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Vị trí</td>
+<td>Nông hay sâu?</td>
+<td>Phù, Trầm, Phục</td>
+</tr>
+<tr class="even">
+<td>Tốc độ</td>
+<td>Mấy nhịp một hơi thở?</td>
+<td>Trì 3, Hoãn 4, bình thường 4–5, Sác 6</td>
+</tr>
+<tr class="odd">
+<td>Lực</td>
+<td>Ấn xuống còn lực không?</td>
+<td>Hư, Thực</td>
+</tr>
+<tr class="even">
+<td>Bề rộng, độ dài</td>
+<td>To hay nhỏ, dài hay ngắn?</td>
+<td>Đại, Tế, Vi, Trường, Đoản</td>
+</tr>
+<tr class="odd">
+<td>Độ trơn</td>
+<td>Trơn hay rít?</td>
+<td>Hoạt, Sáp</td>
+</tr>
+<tr class="even">
+<td>Độ căng</td>
+<td>Mềm hay căng?</td>
+<td>Huyền, Khẩn, Nhu, Nhược</td>
+</tr>
+<tr class="odd">
+<td>Nhịp</td>
+<td>Có ngừng không, ngừng đều không?</td>
+<td>Xúc, Kết, Đại (Đợi), Tán</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="bảng-28-mạch">Bảng 28 mạch</h3>
+<p>Danh sách gộp từ hai bộ 27 mạch: ĐN và NM có Đại (to) mà không có Lao; TH có Lao và coi Đại (to) là Hồng. ĐN và NM còn kể thêm mạch Tuyệt, tức không sờ thấy mạch.</p>
+<div class="tb"><table>
+
+<thead>
+<tr class="header">
+<th>Nhóm</th>
+<th>Mạch</th>
+<th>Cảm giác dưới tay</th>
+<th>Gợi ý chính</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Nông</td>
+<td>Phù 浮</td>
+<td>Nhẹ tay đã rõ, ấn xuống yếu</td>
+<td>Biểu, ngoại cảm; không lực là hư</td>
+</tr>
+<tr class="even">
+<td>Nông</td>
+<td>Nhu 濡</td>
+<td>Nông, nhỏ, mềm; ấn là mất</td>
+<td>Khí huyết hư, thấp</td>
+</tr>
+<tr class="odd">
+<td>Nông</td>
+<td>Khâu 芤</td>
+<td>Nông, to, mềm, giữa rỗng</td>
+<td>Mất máu nhiều</td>
+</tr>
+<tr class="even">
+<td>Nông</td>
+<td>Cách 革</td>
+<td>Căng như da trống, trong rỗng</td>
+<td>Tinh huyết hư kèm hàn</td>
+</tr>
+<tr class="odd">
+<td>Nông</td>
+<td>Tán 散</td>
+<td>Tản mát, nhịp không đều, không gốc</td>
+<td>Nguyên khí ly tán</td>
+</tr>
+<tr class="even">
+<td>Sâu</td>
+<td>Trầm 沉</td>
+<td>Ấn nặng mới rõ</td>
+<td>Lý; có lực là tích, không lực là khí hư, khí uất</td>
+</tr>
+<tr class="odd">
+<td>Sâu</td>
+<td>Phục 伏</td>
+<td>Ấn sát xương, đẩy gân mới thấy</td>
+<td>Tà bế, đau dữ, hàn ngưng</td>
+</tr>
+<tr class="even">
+<td>Sâu</td>
+<td>Lao 牢</td>
+<td>Rất sâu, to, dài, căng chắc</td>
+<td>Âm hàn tích tụ</td>
+</tr>
+<tr class="odd">
+<td>Sâu</td>
+<td>Nhược 弱</td>
+<td>Sâu, nhỏ, mềm; nhấc tay là mất</td>
+<td>Dương khí suy, tinh huyết hư</td>
+</tr>
+<tr class="even">
+<td>Chậm</td>
+<td>Trì 遲</td>
+<td>3 nhịp một hơi thở</td>
+<td>Hàn</td>
+</tr>
+<tr class="odd">
+<td>Chậm</td>
+<td>Hoãn 緩</td>
+<td>4 nhịp, đều, ung dung</td>
+<td>Có vị khí; kiêm mạch khác thì phong, thấp, tỳ hư</td>
+</tr>
+<tr class="even">
+<td>Chậm</td>
+<td>Kết 結</td>
+<td>Chậm, ngừng không theo số</td>
+<td>Âm hàn, khí huyết ngưng, tích</td>
+</tr>
+<tr class="odd">
+<td>Nhanh</td>
+<td>Sác 數</td>
+<td>6 nhịp một hơi thở</td>
+<td>Nhiệt; có lực là thực, không lực là hư</td>
+</tr>
+<tr class="even">
+<td>Nhanh</td>
+<td>Xúc 促</td>
+<td>Nhanh, ngừng không theo số</td>
+<td>Dương nhiệt thịnh, uất tích</td>
+</tr>
+<tr class="odd">
+<td>Nhanh</td>
+<td>Động 動</td>
+<td>Như hạt đậu xoay tại chỗ</td>
+<td>Đau, kinh sợ</td>
+</tr>
+<tr class="even">
+<td>Không lực</td>
+<td>Hư 虛</td>
+<td>To, rỗng mềm, càng ấn càng kém</td>
+<td>Chính khí hư, thương thử</td>
+</tr>
+<tr class="odd">
+<td>Không lực</td>
+<td>Tế 細</td>
+<td>Nhỏ như chỉ, luôn rõ</td>
+<td>Khí huyết hư, thấp</td>
+</tr>
+<tr class="even">
+<td>Không lực</td>
+<td>Vi 微</td>
+<td>Cực nhỏ, như có như không</td>
+<td>Dương khí suy, hư nặng</td>
+</tr>
+<tr class="odd">
+<td>Không lực</td>
+<td>Đoản 短</td>
+<td>Không đầy thốn và xích</td>
+<td>Khí hư hoặc khí trệ</td>
+</tr>
+<tr class="even">
+<td>Không lực</td>
+<td>Sáp 澀</td>
+<td>Rít, nhỏ, ngắn, khó đi</td>
+<td>Tinh huyết thiếu, huyết ứ</td>
+</tr>
+<tr class="odd">
+<td>Không lực</td>
+<td>Đại (Đợi) 代</td>
+<td>Ngừng đúng số nhịp, ngừng lâu</td>
+<td>Tạng khí suy</td>
+</tr>
+<tr class="even">
+<td>Có lực</td>
+<td>Thực 實</td>
+<td>Ba mức đều mạnh, to, dài</td>
+<td>Tà thịnh, thực nhiệt</td>
+</tr>
+<tr class="odd">
+<td>Có lực</td>
+<td>Hồng 洪</td>
+<td>Dâng như sóng rồi rút dần</td>
+<td>Nhiệt thịnh</td>
+</tr>
+<tr class="even">
+<td>Có lực</td>
+<td>Đại (to) 大</td>
+<td>To, nhẹ tay đầy, ấn xuống mềm</td>
+<td>Bệnh đang tiến triển</td>
+</tr>
+<tr class="odd">
+<td>Có lực</td>
+<td>Hoạt 滑</td>
+<td>Trơn như hạt châu lăn</td>
+<td>Đàm, thực tích; có thể mang thai</td>
+</tr>
+<tr class="even">
+<td>Có lực</td>
+<td>Huyền 弦</td>
+<td>Thẳng, dài, căng như dây đàn</td>
+<td>Can đởm, đau, đàm ẩm</td>
+</tr>
+<tr class="odd">
+<td>Có lực</td>
+<td>Khẩn 緊</td>
+<td>Căng và vặn như dây thừng</td>
+<td>Hàn, đau</td>
+</tr>
+<tr class="even">
+<td>Có lực</td>
+<td>Trường 長</td>
+<td>Dài vượt thốn và xích</td>
+<td>Mềm là khỏe, căng là tà nhiệt thịnh</td>
+</tr>
+</tbody>
+</table></div>
+<p>Cách chia sáu nhóm là để dễ học; ĐN và NM chia theo thất biểu, bát lý, cửu đạo.</p>
+<h2 id="khóa-phân-biệt-mạch-dễ-nhầm">Khóa phân biệt mạch dễ nhầm</h2>
+<p>Mỗi cặp chỉ cần một câu hỏi quyết định.</p>
+<div class="tb"><table>
+
+<thead>
+<tr class="header">
+<th>Cặp</th>
+<th>Giống nhau</th>
+<th>Câu hỏi quyết định</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Nhu – Nhược</td>
+<td>Nhỏ, mềm, không lực</td>
+<td>Thấy khi nhẹ tay là Nhu, thấy khi nặng tay là Nhược</td>
+</tr>
+<tr class="even">
+<td>Tế – Vi</td>
+<td>Rất nhỏ</td>
+<td>Luôn rõ là Tế, lờ mờ là Vi</td>
+</tr>
+<tr class="odd">
+<td>Huyền – Khẩn</td>
+<td>Căng như dây</td>
+<td>Căng thẳng là Huyền, căng kèm vặn xoắn là Khẩn</td>
+</tr>
+<tr class="even">
+<td>Huyền – Trường</td>
+<td>Dài</td>
+<td>Căng là Huyền, mềm là Trường</td>
+</tr>
+<tr class="odd">
+<td>Hoạt – Sác</td>
+<td>Cảm giác nhanh</td>
+<td>Hoạt là trơn, Sác là đếm đủ 6 nhịp</td>
+</tr>
+<tr class="even">
+<td>Hoạt – Động</td>
+<td>Hạt tròn dưới tay</td>
+<td>Lăn đi là Hoạt, xoay tại chỗ là Động</td>
+</tr>
+<tr class="odd">
+<td>Hồng – Thực</td>
+<td>To, mạnh</td>
+<td>Dâng rồi rút là Hồng, chắc cả ba mức là Thực</td>
+</tr>
+<tr class="even">
+<td>Khâu – Cách</td>
+<td>Rỗng bên trong</td>
+<td>Vỏ mềm là Khâu, vỏ căng là Cách</td>
+</tr>
+<tr class="odd">
+<td>Cách – Lao</td>
+<td>Căng, to</td>
+<td>Nông và rỗng là Cách, sâu và chắc là Lao</td>
+</tr>
+<tr class="even">
+<td>Hoãn – Trì</td>
+<td>Chậm</td>
+<td>4 nhịp là Hoãn, 3 nhịp là Trì</td>
+</tr>
+<tr class="odd">
+<td>Xúc – Kết – Đợi</td>
+<td>Có nhịp ngừng</td>
+<td>Nhanh là Xúc, chậm là Kết, ngừng đúng số là Đợi</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="tầng-4.-luận-giải">Tầng 4. Luận giải</h2>
+<p>Tên mạch chưa phải là chẩn đoán. Luận giải là ghép bốn lớp: mạch đi cùng, bộ vị, mùa và quan hệ ngũ hành.</p>
+<h3 id="lớp-1-mạch-kiêm">Lớp 1: mạch kiêm</h3>
+<p>Mạch đứng trước cho nơi bệnh, mạch đứng sau cho tính chất bệnh.</p>
+<div class="tb"><table>
+
+<thead>
+<tr class="header">
+<th>Mạch kiêm</th>
+<th>Ý nghĩa</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Phù Khẩn</td>
+<td>Hàn ở biểu, thường không mồ hôi</td>
+</tr>
+<tr class="even">
+<td>Phù Hoãn</td>
+<td>Phong ở biểu, thường có mồ hôi</td>
+</tr>
+<tr class="odd">
+<td>Phù Sác</td>
+<td>Phong nhiệt ở biểu</td>
+</tr>
+<tr class="even">
+<td>Phù Hoạt</td>
+<td>Phong đàm</td>
+</tr>
+<tr class="odd">
+<td>Trầm Trì</td>
+<td>Hàn ở lý</td>
+</tr>
+<tr class="even">
+<td>Trầm Sác</td>
+<td>Nhiệt ở lý</td>
+</tr>
+<tr class="odd">
+<td>Trầm Hoạt</td>
+<td>Đàm ẩm, thực tích</td>
+</tr>
+<tr class="even">
+<td>Trầm Khẩn</td>
+<td>Hàn ở lý gây đau</td>
+</tr>
+<tr class="odd">
+<td>Hoạt Sác</td>
+<td>Đàm nhiệt</td>
+</tr>
+<tr class="even">
+<td>Sác Tế không lực</td>
+<td>Hư nhiệt do âm hư</td>
+</tr>
+<tr class="odd">
+<td>Huyền Sác / Huyền Trì</td>
+<td>Nhiệt thịnh / hàn thịnh ở can đởm</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="lớp-2-bộ-vị">Lớp 2: bộ vị</h3>
+<p>Mạch bệnh nổi ở bộ nào thì nghĩ trước đến tạng phủ và vùng cơ thể của bộ đó. Ví dụ theo TH: Sác ở thốn trái là tâm hỏa (lở miệng lưỡi), ở quan trái là can hỏa, ở quan phải là vị hỏa, ở hai xích là hạ tiêu có nhiệt.</p>
+<h3 id="lớp-3-bản-mạch-và-mùa">Lớp 3: bản mạch và mùa</h3>
+<div class="tb"><table>
+
+<thead>
+<tr class="header">
+<th>Tạng</th>
+<th>Bản mạch</th>
+<th>Mùa</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Can</td>
+<td>Huyền</td>
+<td>Xuân</td>
+</tr>
+<tr class="even">
+<td>Tâm</td>
+<td>Hồng</td>
+<td>Hạ</td>
+</tr>
+<tr class="odd">
+<td>Tỳ</td>
+<td>Hoãn</td>
+<td>Tứ quý, trưởng hạ</td>
+</tr>
+<tr class="even">
+<td>Phế</td>
+<td>Phù, Sáp, Đoản (Mao)</td>
+<td>Thu</td>
+</tr>
+<tr class="odd">
+<td>Thận</td>
+<td>Trầm, Hoạt (Thạch)</td>
+<td>Đông</td>
+</tr>
+</tbody>
+</table></div>
+<p>Mạch chỉ nên <em>hơi</em> mang nét của mùa và vẫn hòa hoãn. Mạch chỉ còn nguyên một nét, không hòa hoãn, là dấu mất vị khí.</p>
+<h3 id="lớp-4-ngũ-tà">Lớp 4: ngũ tà</h3>
+<p>Thấy mạch của tạng khác trên bộ của một tạng thì xét quan hệ sinh khắc. Lấy tạng tâm làm ví dụ (ĐN):</p>
+<table style="width:100%;">
+
+<thead>
+<tr class="header">
+<th>Mạch thấy ở bộ tâm</th>
+<th>Của tạng</th>
+<th>Quan hệ</th>
+<th>Tên gọi</th>
+<th>Hướng xử trí ĐN nêu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Hồng quá mức</td>
+<td>Tâm</td>
+<td>Tự bệnh</td>
+<td>Chính tà</td>
+<td>Trị chính tạng</td>
+</tr>
+<tr class="even">
+<td>Huyền</td>
+<td>Can</td>
+<td>Sinh ta</td>
+<td>Hư tà</td>
+<td>Bồi bổ</td>
+</tr>
+<tr class="odd">
+<td>Hoãn</td>
+<td>Tỳ</td>
+<td>Ta sinh</td>
+<td>Thực tà</td>
+<td>Giải tỏa</td>
+</tr>
+<tr class="even">
+<td>Sáp</td>
+<td>Phế</td>
+<td>Ta khắc</td>
+<td>Vi tà</td>
+<td>Khoan hoãn</td>
+</tr>
+<tr class="odd">
+<td>Trầm</td>
+<td>Thận</td>
+<td>Khắc ta</td>
+<td>Tặc tà</td>
+<td>Tấn công</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="tầng-5.-kết-luận-thuận-hay-nghịch">Tầng 5. Kết luận: thuận hay nghịch</h2>
+<p>Mạch hợp với chứng là thuận, trái với chứng là nghịch. Đây là chỗ cả bốn sách gặp nhau.</p>
+<div class="tb"><table>
+
+<thead>
+<tr class="header">
+<th>Tình huống</th>
+<th>Thuận</th>
+<th>Nghịch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Bệnh mới, tà thịnh</td>
+<td>Phù, Hồng, Sác, Thực</td>
+<td>Trầm, Vi, Tế, Nhược</td>
+</tr>
+<tr class="even">
+<td>Bệnh lâu, chính hư</td>
+<td>Hoãn, Vi, Nhu, Nhược</td>
+<td>Phù, Hồng, Sác, Thực</td>
+</tr>
+<tr class="odd">
+<td>Mất máu</td>
+<td>Nhỏ, hoãn</td>
+<td>Sác, Đại</td>
+</tr>
+<tr class="even">
+<td>Sau sinh</td>
+<td>Hoãn, Hoạt; Trầm Tế cũng được</td>
+<td>Thực, Đại, Huyền, Lao</td>
+</tr>
+<tr class="odd">
+<td>Phù thũng</td>
+<td>Phù, Đại</td>
+<td>Hư, nhỏ</td>
+</tr>
+<tr class="even">
+<td>Hình thể</td>
+<td>Béo mạch hơi trầm, gầy mạch hơi phù</td>
+<td>Người khỏe mạch bệnh, người kiệt mạch quá mạnh</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Mạch và chứng trái nhau thì chưa kết luận.</strong> Sách nêu cả hai cách, bỏ chứng theo mạch và bỏ mạch theo chứng. Trong khám thực tế: bắt lại, hỏi thuốc đang dùng (thuốc chẹn beta làm mạch chậm, chẳng hạn), rồi đối chiếu với khám và cận lâm sàng.</p>
+<p><strong>Bảy mạch quái</strong> (tước trác, ốc lậu, đàn thạch, giải sách, ngư tường, hà du, phủ phí) được các sách coi là dấu rất nguy. Ngày nay gặp nhịp rối loạn như vậy thì ưu tiên đo huyết áp, điện tim và xử trí cấp cứu, không dùng để tiên đoán ngày chết.</p>
+<h2 id="đối-tượng-riêng">Đối tượng riêng</h2>
+<h3 id="phụ-nữ-và-thai-sản">Phụ nữ và thai sản</h3>
+<ul>
+<li><p>Nữ thường mạch xích mạnh hơn thốn, tay phải mạnh hơn tay trái; nam thì ngược lại.</p></li>
+<li><p>Tắt kinh, người khỏe, mạch Hoạt, bộ xích rõ là gợi ý có thai. ĐN thừa nhận 1–2 tháng rất khó xác định và kể lại một lần ông đoán sai. Phải thử thai để khẳng định.</p></li>
+<li><p>Sắp sinh, mạch rời nhịp thường ngày, gọi là ly kinh.</p></li>
+<li><p>Các đoạn đoán con trai, con gái qua mạch <strong>không đưa vào hệ thống</strong>. TH ghi rõ chỉ để tham khảo; <a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat113-2025.pdf">Luật Dân số 2025</a>, Điều 6 khoản 3, cấm lựa chọn giới tính và cấm thông báo, tiết lộ giới tính thai nhi, trừ trường hợp Bộ Y tế quy định.</p></li>
+</ul>
+<h3 id="trẻ-em">Trẻ em</h3>
+<p>Trẻ nhỏ dùng một ngón xem chung ba bộ, kết hợp xem vân ngón trỏ: phong quan nhẹ, khí quan nặng hơn, mệnh quan nặng. Nhịp bình thường của trẻ nhanh hơn người lớn, các sách ghi khoảng 7 nhịp một hơi thở; con số không thống nhất (xem mục sau).</p>
+<h3 id="người-già">Người già</h3>
+<p>Mạch Nhược, Tế, Nhu ở người già còn hợp tuổi; cùng mạch ấy ở người trẻ thì cần tìm nguyên nhân.</p>
+<h2 id="điểm-các-sách-không-thống-nhất">Điểm các sách không thống nhất</h2>
+<p>Các nguồn mâu thuẫn được giữ riêng, không tự hòa giải. Cột cuối là đề xuất, chờ bác sĩ duyệt.</p>
+<div class="tb"><table>
+
+<thead>
+<tr class="header">
+<th>Vấn đề</th>
+<th>Các sách nói gì</th>
+<th>Đề xuất</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Danh sách 27 mạch</td>
+<td>ĐN, NM có Đại (to); TH có Lao, gộp Đại vào Hồng</td>
+<td>Dạy 28 mạch, ghi rõ nguồn</td>
+</tr>
+<tr class="even">
+<td>Vị trí tiểu trường, đại trường</td>
+<td>ĐN, TT: ở thốn; TH: ở xích</td>
+<td>Dùng bảng Vương Thúc Hòa khi thi, ghi chú cách TH</td>
+</tr>
+<tr class="odd">
+<td>Phục và Trầm</td>
+<td>TH, NM: Phục sâu hơn Trầm; ĐN: hai chỗ nói khác nhau, nhấn mạnh Phục nép bên gân</td>
+<td>Theo TH</td>
+</tr>
+<tr class="even">
+<td>Mạch Cách</td>
+<td>TH: nhẹ thì căng, nặng thì rỗng; ĐN, NM: nhẹ hay nặng đều căng</td>
+<td>Theo TH, vì khớp với nghĩa tinh huyết hư</td>
+</tr>
+<tr class="odd">
+<td>Mạch Động</td>
+<td>ĐN: phần nhiều ở bộ quan; TH: cả ba bộ</td>
+<td>Theo TH</td>
+</tr>
+<tr class="even">
+<td>Mạch Huyền</td>
+<td>ĐN: lao tổn, thiên về nhiệt; TH: can đởm, đau, đàm ẩm, có cả hàn và nhiệt</td>
+<td>Theo TH, ghi thêm ý ĐN</td>
+</tr>
+<tr class="odd">
+<td>Mạch Tán</td>
+<td>ĐN, NM: mạch chết; TH: gọi ngay là mạch chết là sai lầm</td>
+<td>Theo TH</td>
+</tr>
+<tr class="even">
+<td>Mạch Đợi và ngày chết</td>
+<td>ĐN, NM, TT có cách tính; TH lược bỏ vì thiếu căn cứ lâm sàng</td>
+<td>Bỏ cách tính</td>
+</tr>
+<tr class="odd">
+<td>Nhân nghinh, khí khẩu</td>
+<td>ĐN: huyệt Dương khê; NM: thốn trái, thốn phải; TT: giữa quan và thốn, trang 63 lại đảo bên; TH: chưa chứng minh được trên lâm sàng</td>
+<td>Chỉ tham khảo</td>
+</tr>
+<tr class="even">
+<td>Nhịp mạch trẻ em</td>
+<td>TH: 7, chỗ khác ghi 6; NM: 7–8 đến 10 tuổi, 5–6 ở 10–12 tuổi; ĐN: 7–8</td>
+<td>Dùng bảng nhịp tim theo tuổi của nhi khoa</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="chỗ-nghi-in-sai-trong-bản-gốc">Chỗ nghi in sai trong bản gốc</h3>
+<ul>
+<li><p>NM, mục mạch kiêm: “Trầm mà Sác là lý hàn”, trái với chính sách ở mục hỗ kiến (lý nhiệt).</p></li>
+<li><p>NM, mục sản hậu: câu “Thật, Đại, Huyền, Cách, Sắc là tỳ vị điều hòa” trái với câu ngay sau.</p></li>
+<li><p>ĐN, bảng bất nội ngoại nhân: can ghi mạch Sáp, phần lời ghi mạch Động.</p></li>
+<li><p>ĐN, bảng tứ quý ghi 13 ngày, phần lời tính 18 ngày.</p></li>
+<li><p>TT, trang 60: “mạch Hồng giữa không có, hai bên có” là mô tả của mạch Khâu (Khổng).</p></li>
+</ul>
+<h2 id="mạch-thái-tố-để-ngoài-phần-chẩn-bệnh">Mạch Thái tố: để ngoài phần chẩn bệnh</h2>
+<p>TT và phần hai của NM dùng mạch để đoán công danh, tiền tài, vợ chồng, tuổi thọ, tà ma. ĐN nói thẳng đây là mạch xem vận số, không thuộc phạm vi xem mạch biết bệnh. TH cũng chép rằng sách mạch truyền dưới tên Trương Thái Tố là ngụy tạo.</p>
+<p>Vì vậy hệ thống này chỉ giữ của TT các phần trùng với mạch học thông thường: ba mức ấn, sáu bộ, mạch bốn mùa, bảy mạch quái. Phần số mệnh có giá trị tư liệu văn hóa, không dùng tư vấn cho người bệnh.</p>
+<h2 id="lộ-trình-học-và-giới-hạn-sử-dụng">Lộ trình học và giới hạn sử dụng</h2>
+<p>Học theo cặp đối lập, mỗi tuần một nhóm, luôn bắt tay thật song song với đọc.</p>
+<ol type="1">
+<li><p>Tuần 1: thao tác, ba mức ấn, Phù – Trầm, Trì – Sác.</p></li>
+<li><p>Tuần 2: Hư – Thực, Hoãn – Hồng – Đại.</p></li>
+<li><p>Tuần 3: Hoạt – Sáp, Huyền – Khẩn.</p></li>
+<li><p>Tuần 4: Trường – Đoản, Tế – Vi, Nhu – Nhược.</p></li>
+<li><p>Tuần 5: Tán, Phục, Khâu, Cách, Lao, Động, ba mạch ngừng nhịp.</p></li>
+<li><p>Tuần 6: sáu bộ, mạch kiêm, thuận nghịch.</p></li>
+</ol>
+<p>ĐN khuyên vẽ lại mạch vào bệnh án sau mỗi lần khám. Có thể thêm một bước: hai người bắt cùng một người bệnh, ghi độc lập rồi so kết quả.</p>
+<p><strong>Giới hạn.</strong> Kết quả bắt mạch phụ thuộc nhiều vào người khám. Một <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6864748">tổng quan hệ thống 21 nghiên cứu</a> về chẩn đoán y học cổ truyền Trung Quốc ghi nhận độ đồng thuận giữa các thầy thuốc phần lớn từ thấp đến trung bình (kappa trung bình 0,34 ở 7 nghiên cứu). Vì vậy mạch là một phần của tứ chẩn, không thay cho đo huyết áp, điện tim hay xét nghiệm. Mạch ngừng nhịp, mạch quá nhanh hoặc quá chậm cần làm điện tim.</p>
+<h2 id="nguồn">Nguồn</h2>
+<ul>
+<li><p>Lý Thời Trân, <em>Tần Hồ mạch học</em>, bản dịch có lời giải và chú thích.</p></li>
+<li><p>Lê Đức Thiếp, <em>Định Ninh tôi học mạch</em>, bản đánh máy lại của VATMFORUM.</p></li>
+<li><p>Nguyễn Văn Minh, <em>Phương pháp xem mạch Đông phương</em>, NXB Tổng hợp Đồng Tháp.</p></li>
+<li><p>Nguyễn Khắc Thành dịch, <em>Mạch Thái Tố</em>, 1973.</p></li>
+<li><p><a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat113-2025.pdf">Luật Dân số số 113/2025/QH15</a>, hiệu lực từ 01/7/2026.</p></li>
+<li><p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6864748">Jacobson và cộng sự, tổng quan hệ thống về đồng thuận giữa người khám trong y học cổ truyền Trung Quốc</a>.</p></li>
+</ul>
+</main></body></html>
